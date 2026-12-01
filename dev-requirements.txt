@@ -28,7 +28,7 @@ mypy==2.4.1
     # via
     #   datahub (pyproject.toml)
     #   pytest-mypy
-mypy-extensions==1.1.0
+mypy-extensions==1.2.0
     # via mypy
 nodeenv==1.11.0
     # via pre-commit
