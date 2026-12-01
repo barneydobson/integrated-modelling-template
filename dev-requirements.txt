@@ -36,7 +36,7 @@ packaging==26.3
     # via
     #   build
     #   pytest
-pip-tools==7.6.2
+pip-tools==7.7.0
     # via datahub (pyproject.toml)
 platformdirs==4.14.9
     # via virtualenv
