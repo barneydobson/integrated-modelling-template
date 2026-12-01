@@ -60,7 +60,7 @@ pytest-mock==3.17.0
     # via datahub (pyproject.toml)
 pytest-mypy==1.1.0
     # via datahub (pyproject.toml)
-pyyaml==6.0.3
+pyyaml==6.0.4
     # via pre-commit
 ruff==0.17.6
     # via datahub (pyproject.toml)
